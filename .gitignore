@@ -1,0 +1,120 @@
+# ========================
+# Node.js / Backend (be/)
+# ========================
+
+# Dependencies
+be/node_modules/
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ========================
+# Flutter / Frontend (fe/)
+# ========================
+
+# Miscellaneous
+fe/*.class
+fe/*.log
+fe/*.pyc
+fe/*.swp
+fe/.DS_Store
+fe/.atom/
+fe/.buildlog/
+fe/.history
+fe/.svn/
+fe/migrate_working_dir/
+
+# IntelliJ related
+fe/*.iml
+fe/*.ipr
+fe/*.iws
+fe/.idea/
+
+# VS Code related
+fe/.vscode/
+
+# Flutter/Dart/Pub related
+fe/**/doc/api/
+fe/**/ios/Flutter/.last_build_id
+fe/.dart_tool/
+fe/.flutter-plugins
+fe/.flutter-plugins-dependencies
+fe/.pub-cache/
+fe/.pub/
+fe/build/
+fe/.packages
+
+# Symbolication related
+fe/app.*.symbols
+
+# Obfuscation related
+fe/app.*.map.json
+
+# Android Studio will place build artifacts here
+fe/android/app/debug
+fe/android/app/profile
+fe/android/app/release
+fe/android/.gradle/
+fe/android/local.properties
+fe/android/captures/
+fe/android/gradlew
+fe/android/gradlew.bat
+fe/android/gradle/
+
+# iOS/macOS
+fe/ios/Pods/
+fe/ios/.symlinks/
+fe/ios/Flutter/Flutter.framework
+fe/ios/Flutter/Flutter.podspec
+fe/macos/Flutter/Flutter-Debug.xcconfig
+fe/macos/Flutter/Flutter-Release.xcconfig
+fe/macos/Flutter/Flutter-Profile.xcconfig
+
+# Windows
+fe/windows/flutter/ephemeral/
+
+# Linux
+fe/linux/flutter/ephemeral/
+
+# Web
+fe/web/.dart_tool/
+
+# Exceptions to above rules
+!fe/**/ios/**/default.mode1v3
+!fe/**/ios/**/default.mode2v3
+!fe/**/ios/**/default.pbxuser
+!fe/**/ios/**/default.perspectivev3
+!fe/.metadata
+!fe/pubspec.lock
